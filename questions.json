@@ -1,0 +1,1336 @@
+{
+  "title": "AWS Certified AI Practitioner (AIF-C01) Practice Test",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the primary relationship between Artificial Intelligence, Machine Learning, and Deep Learning?",
+      "options": [
+        "They are interchangeable terms describing the same technology and concepts",
+        "ML is a subset of AI, and Deep Learning is a specialized subset of ML",
+        "Deep Learning is the broadest category containing both AI and ML",
+        "AI and ML are separate fields with no hierarchical relationship"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI is the broadest field encompassing technologies that simulate human intelligence. Machine Learning is a subset focused on learning from data. Deep Learning is a specialized subset of ML using neural networks with multiple layers.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 2,
+      "question": "A company wants to group customers based on purchasing behavior without predefined categories. Which learning approach is most appropriate?",
+      "options": [
+        "Supervised learning with classification algorithms for customer segmentation",
+        "Unsupervised learning with clustering to discover natural patterns",
+        "Reinforcement learning with reward signals for behavior analysis",
+        "Semi-supervised learning combining labeled and unlabeled datasets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unsupervised learning is ideal for finding patterns without predefined labels. Clustering algorithms group similar data points together, making it perfect for customer segmentation without prior categorization.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 3,
+      "question": "Which type of inferencing should a financial institution use for real-time fraud detection on transactions?",
+      "options": [
+        "Batch inferencing processing transactions at end of business day",
+        "Real-time inferencing for immediate prediction on each transaction",
+        "Scheduled inferencing running fraud checks every hour on queue",
+        "Offline inferencing analyzing historical patterns for future use"
+      ],
+      "correctIndex": 1,
+      "explanation": "Real-time inferencing processes data and returns predictions immediately, which is crucial for fraud detection where instant decisions are needed to approve or flag transactions as they occur.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 4,
+      "question": "A chatbot improves its responses over time based on user feedback and interaction outcomes. Which learning paradigm does this represent?",
+      "options": [
+        "Supervised learning where the model learns from labeled examples",
+        "Unsupervised learning finding hidden patterns in user data",
+        "Reinforcement learning improving through rewards and penalties",
+        "Transfer learning applying knowledge from pretrained models"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reinforcement learning involves an agent learning through interaction with an environment and receiving feedback. The chatbot learns to maximize positive user responses over time.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 5,
+      "question": "Customer information stored in a relational database with rows and columns represents which type of data?",
+      "options": [
+        "Unstructured data requiring complex processing pipelines",
+        "Time-series data indexed sequentially over time periods",
+        "Tabular data organized in structured rows and columns",
+        "Semi-structured data with flexible schema definitions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tabular data is organized in rows and columns like spreadsheets or database tables. This structured format is common in business applications and works well with traditional ML algorithms.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 6,
+      "question": "In the context of generative AI, what are tokens?",
+      "options": [
+        "Security credentials used to authenticate API requests to models",
+        "Fundamental units of text that AI models process and generate",
+        "Reward points accumulated during reinforcement learning training",
+        "Encryption keys used for protecting sensitive training data"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tokens are the basic units of text that generative AI models process. They can be words, parts of words, or characters. Understanding tokenization is important as it affects model performance and API costs.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 7,
+      "question": "What is the primary purpose of embeddings in generative AI applications?",
+      "options": [
+        "Encrypting sensitive data before sending it to the model",
+        "Creating vector representations that capture semantic meaning",
+        "Compressing large models for faster inference on edge devices",
+        "Formatting output responses for consistent user presentation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Embeddings are dense vector representations that capture semantic meanings. They allow AI models to understand relationships between text based on meaning rather than exact keyword matches.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 8,
+      "question": "Which AWS service provides access to foundation models from multiple providers through a single API?",
+      "options": [
+        "Amazon SageMaker for building and training custom ML models",
+        "Amazon Bedrock for managed access to foundation models",
+        "Amazon Comprehend for natural language processing tasks",
+        "AWS Lambda for serverless function execution and compute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Bedrock is a fully managed service that provides access to foundation models from AWS and third-party providers through a single API, enabling developers to build generative AI applications.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 9,
+      "question": "What is a significant limitation of generative AI models that businesses must consider?",
+      "options": [
+        "They can only process numerical data and structured databases",
+        "They may produce hallucinations containing false information",
+        "They require constant human supervision for every response",
+        "They cannot be customized for specific business use cases"
+      ],
+      "correctIndex": 1,
+      "explanation": "Generative AI models can produce hallucinations - plausible-sounding but factually incorrect information. Users and developers must be aware of this limitation when deploying these models.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 10,
+      "question": "At which stage of the foundation model lifecycle is a pretrained model adapted to specific industry data?",
+      "options": [
+        "Pre-training stage where the model learns general knowledge",
+        "Fine-tuning stage adapting the model to specific domains",
+        "Deployment stage when the model serves production traffic",
+        "Data selection stage choosing appropriate training sources"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fine-tuning is the process of further training a pre-trained foundation model on specific datasets. This adapts the model's general knowledge to perform well on particular domains or tasks.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 11,
+      "question": "What type of AI model can process and generate content across text, images, and audio?",
+      "options": [
+        "Single-modal models specialized for one data type only",
+        "Multi-modal models handling diverse content types together",
+        "Transformer models designed exclusively for text processing",
+        "Diffusion models created specifically for image generation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multi-modal models can process and generate content across different types of data including text, images, and audio. They enable comprehensive AI applications that understand diverse content forms.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 12,
+      "question": "Which prompt engineering technique breaks complex problems into intermediate reasoning steps?",
+      "options": [
+        "Zero-shot learning performing tasks without specific examples",
+        "Chain-of-thought guiding logical step-by-step reasoning",
+        "Few-shot learning providing multiple examples for guidance",
+        "Prompt templates using predefined reusable structures"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chain-of-thought prompting breaks down complex problems into intermediate steps, guiding the AI through logical reasoning. This leads to more accurate and explainable results for multi-step tasks.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 13,
+      "question": "A team wants to generate marketing content without providing specific examples. Which technique is appropriate?",
+      "options": [
+        "Few-shot learning with multiple example inputs and outputs",
+        "Zero-shot learning leveraging the model's general knowledge",
+        "Single-shot learning with one example to set the format",
+        "Chain-of-thought with detailed step-by-step instructions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zero-shot learning asks the model to perform tasks without specific examples, leveraging its general knowledge. This is ideal when you want to explore capabilities without providing training examples.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 14,
+      "question": "Which evaluation metric is primarily used for assessing text summarization quality?",
+      "options": [
+        "BLEU measuring n-gram precision in translation outputs",
+        "ROUGE comparing generated text against reference summaries",
+        "BERTScore computing semantic similarity using embeddings",
+        "Perplexity measuring model uncertainty on test datasets"
+      ],
+      "correctIndex": 1,
+      "explanation": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation) is primarily used for evaluating automatic summarization. It compares generated text against reference texts using n-gram overlap.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 15,
+      "question": "Which metric is the industry standard for evaluating machine translation quality?",
+      "options": [
+        "ROUGE measuring recall-oriented text overlap and similarity",
+        "BLEU calculating precision of n-grams against references",
+        "BERTScore using contextual embeddings for semantic matching",
+        "F1 Score balancing precision and recall in classification"
+      ],
+      "correctIndex": 1,
+      "explanation": "BLEU (Bilingual Evaluation Understudy) is the industry standard for machine translation evaluation. It measures n-gram precision between generated and reference translations.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 16,
+      "question": "What advantage does BERTScore have over traditional metrics like ROUGE and BLEU?",
+      "options": [
+        "It is computationally faster and requires fewer resources",
+        "It captures semantic similarity including paraphrases better",
+        "It provides more detailed debugging and error information",
+        "It works without requiring any reference text for comparison"
+      ],
+      "correctIndex": 1,
+      "explanation": "BERTScore uses contextual embeddings to capture semantic meaning, handling paraphrases and synonyms better than metrics that rely on exact n-gram overlap.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 17,
+      "question": "A financial analyst is concerned about data leakage when using AI for analysis. Which prompt engineering risk does this represent?",
+      "options": [
+        "Jailbreaking attempting to bypass model safety guidelines",
+        "Exposure risking disclosure of sensitive information",
+        "Poisoning using malicious inputs to manipulate outputs",
+        "Hijacking overriding the intended model behavior patterns"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exposure refers to inadvertent disclosure of sensitive information through prompts or AI responses. Financial analysis carries high risk of exposing confidential data.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 18,
+      "question": "What is Retrieval Augmented Generation (RAG) in generative AI?",
+      "options": [
+        "A technique for compressing models to reduce inference costs",
+        "Combining information retrieval with generation for accuracy",
+        "A method for fine-tuning models on proprietary datasets",
+        "An approach for generating multiple response variations"
+      ],
+      "correctIndex": 1,
+      "explanation": "RAG enhances language models by retrieving relevant information from external knowledge bases before generating responses. This improves accuracy and allows access to current information.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 19,
+      "question": "Which responsible AI feature ensures AI systems perform consistently across various scenarios including edge cases?",
+      "options": [
+        "Fairness ensuring equitable treatment across all user groups",
+        "Robustness maintaining reliable performance in diverse conditions",
+        "Inclusivity considering diverse perspectives in AI development",
+        "Veracity providing accurate and truthful output information"
+      ],
+      "correctIndex": 1,
+      "explanation": "Robustness means AI systems perform consistently across various scenarios including edge cases and unexpected inputs. This requires thorough testing and validation.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 20,
+      "question": "Which AWS service helps implement guardrails to ensure generative AI operates within ethical boundaries?",
+      "options": [
+        "Amazon SageMaker for end-to-end ML model development",
+        "Guardrails for Amazon Bedrock filtering inputs and outputs",
+        "Amazon Comprehend for natural language understanding tasks",
+        "AWS CloudTrail for auditing and logging API activities"
+      ],
+      "correctIndex": 1,
+      "explanation": "Guardrails for Amazon Bedrock provides content filtering, input validation, and output formatting to ensure generative AI applications operate within predefined ethical and operational boundaries.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 21,
+      "question": "What is a key legal risk when working with generative AI trained on copyrighted material?",
+      "options": [
+        "Increased computational costs during model inference phase",
+        "Potential intellectual property infringement in model outputs",
+        "Slower response times compared to traditional rule systems",
+        "Difficulty integrating with existing enterprise applications"
+      ],
+      "correctIndex": 1,
+      "explanation": "Generative AI models trained on copyrighted material may produce outputs that infringe on existing intellectual property rights, creating legal liability for organizations.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 22,
+      "question": "What characteristic of high-quality datasets helps prevent AI models from favoring overrepresented groups?",
+      "options": [
+        "Currency ensuring data reflects recent trends and patterns",
+        "Balanced distribution across different categories and groups",
+        "Cleanliness removing errors duplicates and inconsistencies",
+        "Relevance focusing on pertinent data for the problem domain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Balanced datasets have proper distribution across different categories, preventing the model from developing bias toward overrepresented groups in the training data.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 23,
+      "question": "Which AWS service forms the foundation of access control for AI systems and resources?",
+      "options": [
+        "AWS KMS for creating and managing cryptographic keys",
+        "AWS IAM for controlling access to services and resources",
+        "Amazon Macie for discovering sensitive data in datasets",
+        "AWS PrivateLink for private access to AWS services"
+      ],
+      "correctIndex": 1,
+      "explanation": "IAM (Identity and Access Management) is foundational for AWS security, controlling who can access AI services and resources. It uses roles, policies, and permissions boundaries.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 24,
+      "question": "Which service automatically discovers and protects sensitive data like PII in datasets?",
+      "options": [
+        "AWS KMS for encryption key management and rotation",
+        "Amazon Macie using ML to find and classify sensitive data",
+        "AWS CloudTrail for logging API calls and user activities",
+        "Amazon Inspector for security vulnerability assessments"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Macie uses machine learning to automatically discover, classify, and protect sensitive data including PII. It's valuable for identifying sensitive information in AI training datasets.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 25,
+      "question": "Under the AWS Shared Responsibility Model, what is the customer responsible for in AI systems?",
+      "options": [
+        "Physical security of data centers hosting AWS infrastructure",
+        "Securing AI models, training data, and application logic",
+        "Maintaining the underlying compute and network infrastructure",
+        "Patching and updating the operating systems on EC2 hosts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Customers are responsible for security 'in' the cloud including their AI models, training data, and applications. AWS handles security 'of' the cloud infrastructure.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 26,
+      "question": "What AWS feature allows documentation of ML model information including training data and performance?",
+      "options": [
+        "AWS Glue Data Catalog for metadata about datasets",
+        "Amazon SageMaker Model Cards for standardized model docs",
+        "AWS Lake Formation for building secure data lakes",
+        "Amazon Athena for interactive data query services"
+      ],
+      "correctIndex": 1,
+      "explanation": "SageMaker Model Cards document essential ML model information in a standardized format including purpose, training data sources, performance metrics, and ethical considerations.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 27,
+      "question": "Which AWS service is designed for natural language processing tasks like sentiment analysis?",
+      "options": [
+        "Amazon Rekognition for image and video content analysis",
+        "Amazon Comprehend for NLP insights and text understanding",
+        "Amazon Polly for converting text to lifelike speech audio",
+        "Amazon Transcribe for converting speech audio to text"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Comprehend is an NLP service using ML to find insights in text. It handles sentiment analysis, entity recognition, key phrase extraction, and language detection.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 28,
+      "question": "Which AWS service would you use to build a conversational chatbot with voice and text?",
+      "options": [
+        "Amazon Polly for text-to-speech voice generation output",
+        "Amazon Lex for building conversational interfaces and bots",
+        "Amazon Transcribe for speech recognition and transcription",
+        "Amazon Translate for machine translation between languages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Lex is designed for building conversational interfaces using voice and text. It provides automatic speech recognition and natural language understanding capabilities.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 29,
+      "question": "Which AWS service provides image and video analysis including face detection?",
+      "options": [
+        "Amazon Comprehend for text analysis and NLP capabilities",
+        "Amazon Rekognition for computer vision and image analysis",
+        "Amazon Textract for document text and data extraction",
+        "Amazon Kendra for intelligent enterprise search services"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Rekognition provides computer vision capabilities including image and video analysis, face detection, object recognition, and content moderation.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 30,
+      "question": "Which service extracts text and structured data from documents like forms and tables?",
+      "options": [
+        "Amazon Comprehend for understanding natural language text",
+        "Amazon Textract for document analysis and data extraction",
+        "Amazon Kendra for enterprise search and question answering",
+        "Amazon Translate for multilingual text translation tasks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Textract automatically extracts text, handwriting, and data from scanned documents. It goes beyond OCR to identify forms and tables for structured data extraction.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 31,
+      "question": "Which AWS service is best for time-series forecasting like predicting future sales?",
+      "options": [
+        "Amazon Personalize for generating product recommendations",
+        "Amazon Forecast for time-series predictions and planning",
+        "Amazon SageMaker for custom ML model training pipelines",
+        "Amazon Comprehend for analyzing time-based text patterns"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Forecast uses ML to deliver accurate time-series forecasts. It's designed for predicting business outcomes like product demand, resource needs, and financial performance.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 32,
+      "question": "Which service provides personalized product and content recommendations?",
+      "options": [
+        "Amazon Forecast for predicting future demand and trends",
+        "Amazon Personalize for real-time personalized recommendations",
+        "Amazon Kendra for intelligent search across enterprise data",
+        "Amazon Comprehend for understanding customer feedback text"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Personalize enables developers to build applications with real-time personalized recommendations using the same ML technology used by Amazon.com.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 33,
+      "question": "Which AWS service provides an end-to-end platform for building, training, and deploying ML models?",
+      "options": [
+        "Amazon Bedrock for accessing managed foundation models",
+        "Amazon SageMaker for complete ML development lifecycle",
+        "AWS Lambda for running serverless compute functions",
+        "Amazon EMR for big data processing with Spark clusters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon SageMaker is a fully managed ML platform that provides all components for building, training, and deploying models at scale with built-in algorithms and custom model support.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 34,
+      "question": "Which service converts text to natural-sounding speech in multiple languages?",
+      "options": [
+        "Amazon Transcribe for converting speech audio to text",
+        "Amazon Polly for text-to-speech synthesis and generation",
+        "Amazon Translate for text translation between languages",
+        "Amazon Lex for conversational chatbot voice interfaces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Polly converts text to lifelike speech, allowing creation of applications that talk. It supports multiple languages, voices, and SSML for enhanced control.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 35,
+      "question": "What is the purpose of the temperature parameter in text generation models?",
+      "options": [
+        "It controls the maximum length of generated text output",
+        "It adjusts the randomness and creativity of model outputs",
+        "It sets the processing speed for faster response times",
+        "It determines the cost per token for API usage billing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Temperature controls the randomness of model outputs. Lower values make outputs more focused and deterministic, while higher values increase creativity and variation.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 36,
+      "question": "What does top-p (nucleus) sampling control in text generation?",
+      "options": [
+        "The maximum number of tokens in the generated response",
+        "The diversity of text by limiting cumulative token probability",
+        "The processing priority for different user request types",
+        "The encryption level for protecting generated content"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top-p sampling dynamically selects tokens whose cumulative probability exceeds threshold p. This balances diversity and quality by limiting which tokens are considered.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 37,
+      "question": "Which technique involves providing 2-5 examples to guide model understanding of a task?",
+      "options": [
+        "Zero-shot learning using only task instructions without examples",
+        "Few-shot learning demonstrating patterns through multiple examples",
+        "Chain-of-thought breaking problems into reasoning steps",
+        "Single-shot learning with exactly one example for format"
+      ],
+      "correctIndex": 1,
+      "explanation": "Few-shot learning provides multiple examples (typically 2-5) to demonstrate the expected input-output patterns, significantly improving model performance on specific tasks.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 38,
+      "question": "What is a negative prompt in prompt engineering?",
+      "options": [
+        "A prompt that produces incorrect or error responses",
+        "Instructions telling the model what to avoid in outputs",
+        "A failed attempt that needs to be refined and retried",
+        "User feedback indicating dissatisfaction with results"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negative prompts are instructions that tell the model what to exclude or avoid in its response. This technique refines outputs by explicitly stating what shouldn't be included.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 39,
+      "question": "What is the main purpose of diffusion models in generative AI?",
+      "options": [
+        "Processing and understanding natural language text inputs",
+        "Generating high-quality images through iterative denoising",
+        "Translating content between different spoken languages",
+        "Compressing large models for efficient edge deployment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diffusion models are particularly effective for image generation. They work by learning to reverse a noise-adding process, gradually transforming random noise into coherent images.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 40,
+      "question": "When is continuous (pre-training) model training most appropriate?",
+      "options": [
+        "When you need real-time inference for production workloads",
+        "When incorporating new domain knowledge into the base model",
+        "When deploying the model to edge devices with limited memory",
+        "When reducing inference costs through model quantization"
+      ],
+      "correctIndex": 1,
+      "explanation": "Continued pre-training is used to incorporate new domain-specific knowledge into a foundation model before fine-tuning, expanding its base understanding in specialized areas.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 41,
+      "question": "What is model distillation in the context of foundation models?",
+      "options": [
+        "The process of training larger models from smaller ones",
+        "Transferring knowledge from large to smaller efficient models",
+        "Combining multiple models into one unified architecture",
+        "Removing sensitive data from model training datasets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Model distillation transfers knowledge from a large teacher model to a smaller student model. This creates more efficient models suitable for deployment with limited resources.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 42,
+      "question": "Which responsible AI principle focuses on ensuring AI doesn't discriminate based on protected characteristics?",
+      "options": [
+        "Robustness ensuring consistent performance across scenarios",
+        "Fairness preventing discrimination based on protected traits",
+        "Veracity maintaining accuracy and truthfulness in outputs",
+        "Safety implementing safeguards against potential harm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fairness ensures AI systems treat all individuals equitably, providing equal opportunities regardless of characteristics like race, gender, age, or socioeconomic status.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 43,
+      "question": "What is the term for AI-generated content that appears plausible but is factually incorrect?",
+      "options": [
+        "Bias when models favor certain groups over others",
+        "Hallucination producing false but plausible information",
+        "Drift when model performance degrades over time",
+        "Overfitting when models memorize training data exactly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hallucinations are outputs that sound plausible but contain factually incorrect information. This is a known limitation of generative AI requiring verification and human oversight.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 44,
+      "question": "Which practice helps ensure AI model decisions can be understood and explained?",
+      "options": [
+        "Increasing model size for better performance metrics",
+        "Implementing transparency and explainability mechanisms",
+        "Using more complex neural network architectures",
+        "Training on larger datasets from diverse sources"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transparency and explainability allow stakeholders to understand how AI systems make decisions. This is essential for building trust and meeting regulatory requirements.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 45,
+      "question": "What AWS service encrypts data at rest and in transit for AI workloads?",
+      "options": [
+        "Amazon Macie for discovering sensitive data in storage",
+        "AWS KMS for creating and managing encryption keys",
+        "AWS CloudTrail for logging API calls and activities",
+        "Amazon GuardDuty for threat detection and monitoring"
+      ],
+      "correctIndex": 1,
+      "explanation": "AWS Key Management Service (KMS) creates and manages cryptographic keys for encrypting data. For AI workloads, it protects training datasets, model artifacts, and inference results.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 46,
+      "question": "What is data lineage in the context of AI systems?",
+      "options": [
+        "The algorithm used to train the machine learning model",
+        "The complete lifecycle tracking of data origins and transformations",
+        "The format in which data is stored in the database",
+        "The speed at which data flows through the pipeline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Data lineage tracks the complete lifecycle of data including origins, movements, transformations, and destinations. It ensures transparency and helps identify biases or quality issues.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 47,
+      "question": "Which AWS service provides intelligent enterprise search using natural language queries?",
+      "options": [
+        "Amazon Textract for extracting data from documents",
+        "Amazon Kendra for ML-powered enterprise search",
+        "Amazon Comprehend for text analysis and understanding",
+        "Amazon Athena for SQL queries on data in S3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Kendra is an intelligent enterprise search service powered by ML. It allows users to search across multiple data sources using natural language questions.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 48,
+      "question": "Which service converts speech to text for transcription applications?",
+      "options": [
+        "Amazon Polly for generating speech audio from text input",
+        "Amazon Transcribe for automatic speech recognition to text",
+        "Amazon Translate for converting text between languages",
+        "Amazon Comprehend for understanding speech sentiment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Transcribe is an automatic speech recognition service that converts speech to text. It supports real-time and batch transcription with speaker identification.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 49,
+      "question": "What is overfitting in machine learning?",
+      "options": [
+        "When the model is too simple to capture data patterns",
+        "When the model learns training data too well including noise",
+        "When the model takes excessive time to complete training",
+        "When the model requires too much memory for deployment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Overfitting occurs when a model learns the training data too well, including noise and random fluctuations. This results in poor generalization to new, unseen data.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 50,
+      "question": "What is underfitting in machine learning models?",
+      "options": [
+        "When the model memorizes all training examples exactly",
+        "When the model is too simple to capture underlying patterns",
+        "When the model produces outputs that are too long",
+        "When the model training takes longer than expected"
+      ],
+      "correctIndex": 1,
+      "explanation": "Underfitting occurs when a model is too simple to capture the underlying patterns in the data. It performs poorly on both training and test data.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 51,
+      "question": "Which transformer architecture component allows the model to focus on relevant parts of input?",
+      "options": [
+        "Embedding layer converting tokens to vector representations",
+        "Attention mechanism weighting importance of different inputs",
+        "Output layer producing final predictions and responses",
+        "Normalization layer stabilizing training gradients flow"
+      ],
+      "correctIndex": 1,
+      "explanation": "The attention mechanism allows transformer models to focus on relevant parts of the input when processing each element. This enables understanding of context and relationships.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 52,
+      "question": "What is the primary benefit of using prompt templates in enterprise applications?",
+      "options": [
+        "They eliminate the need for any human prompt review",
+        "They maintain consistency and can be optimized over time",
+        "They guarantee perfect accuracy in all model responses",
+        "They automatically handle all edge cases and errors"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prompt templates are pre-designed structures that maintain consistency across interactions. They can be customized for specific use cases and optimized over time for better results.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 53,
+      "question": "What type of attack attempts to manipulate AI model behavior through malicious inputs?",
+      "options": [
+        "Data lineage attacks targeting metadata repositories",
+        "Prompt injection and poisoning attacks on model inputs",
+        "Compression attacks reducing model size unexpectedly",
+        "Latency attacks slowing down model response times"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prompt injection and poisoning attacks use malicious inputs to manipulate model behavior, potentially causing biased, harmful, or unintended outputs.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 54,
+      "question": "What is jailbreaking in the context of generative AI?",
+      "options": [
+        "Optimizing model performance for faster inference speed",
+        "Attempting to bypass ethical guidelines and safety measures",
+        "Converting models to run on different hardware platforms",
+        "Extracting training data from deployed model endpoints"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jailbreaking refers to crafting prompts specifically designed to circumvent model safeguards and ethical guidelines, potentially generating harmful or inappropriate content.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 55,
+      "question": "Which factor should be prioritized when selecting a foundation model for cost-sensitive applications?",
+      "options": [
+        "Maximum possible model size for best performance",
+        "Token efficiency and pricing for the use case",
+        "Number of parameters regardless of actual needs",
+        "Training data size without considering relevance"
+      ],
+      "correctIndex": 1,
+      "explanation": "For cost-sensitive applications, token efficiency and pricing should be prioritized. Smaller models may provide adequate performance at lower cost for many use cases.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 56,
+      "question": "What is the purpose of human-in-the-loop in AI systems?",
+      "options": [
+        "Replacing all AI decisions with human judgment only",
+        "Maintaining human oversight for critical AI decisions",
+        "Training humans to think more like AI systems",
+        "Eliminating the need for any model evaluation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Human-in-the-loop maintains human oversight in critical decision-making processes. AI serves as a supportive tool while humans retain final decision authority.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 57,
+      "question": "What environmental consideration should guide responsible AI model selection?",
+      "options": [
+        "Always choosing the largest available model for accuracy",
+        "Prioritizing energy-efficient models with lower carbon footprint",
+        "Using separate infrastructure for each model deployment",
+        "Training new models from scratch for every use case"
+      ],
+      "correctIndex": 1,
+      "explanation": "Responsible model selection considers environmental impact including energy efficiency and carbon footprint. Choosing appropriately sized models and reusing pretrained models reduces environmental impact.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 58,
+      "question": "Which service enables private connectivity to AWS AI services without public internet exposure?",
+      "options": [
+        "Amazon VPC for creating isolated virtual networks",
+        "AWS PrivateLink for private access to AWS services",
+        "AWS Direct Connect for dedicated network connections",
+        "Amazon Route 53 for DNS management and routing"
+      ],
+      "correctIndex": 1,
+      "explanation": "AWS PrivateLink enables private access to AWS services without exposing traffic to the public internet. This securely connects VPCs to SageMaker endpoints and other AI services.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 59,
+      "question": "What is Amazon Q Business designed for?",
+      "options": [
+        "Training custom machine learning models from scratch",
+        "Generative AI assistant for enterprise productivity tasks",
+        "Managing AWS infrastructure and resource provisioning",
+        "Monitoring application performance and debugging issues"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Q Business is a generative AI-powered assistant designed for enterprise productivity. It can answer questions, generate content, and complete tasks using company data.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 60,
+      "question": "What is Amazon Q Developer primarily used for?",
+      "options": [
+        "Managing enterprise data warehouses and analytics",
+        "AI-powered coding assistance and software development",
+        "Creating marketing content and social media posts",
+        "Processing customer service tickets and requests"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Q Developer is an AI-powered coding assistant that helps developers write, debug, and optimize code. It provides code suggestions and can explain existing code.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 61,
+      "question": "What distinguishes labeled data from unlabeled data in machine learning?",
+      "options": [
+        "Labeled data is encrypted while unlabeled data is not",
+        "Labeled data includes input-output pairs for training",
+        "Labeled data is larger in size than unlabeled data",
+        "Labeled data comes from verified sources only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Labeled data includes both input features and corresponding output labels used in supervised learning. Unlabeled data contains only inputs without corresponding labels.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 62,
+      "question": "What type of data includes documents, images, and audio without predefined format?",
+      "options": [
+        "Structured data organized in database tables and rows",
+        "Unstructured data lacking a predefined data format",
+        "Time-series data indexed sequentially by timestamp",
+        "Tabular data arranged in spreadsheet format"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unstructured data lacks a predefined format and includes text documents, images, audio files, and videos. It requires specialized processing techniques for AI applications.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 63,
+      "question": "Which ML approach learns through trial and error with rewards for desired actions?",
+      "options": [
+        "Supervised learning using labeled training examples",
+        "Reinforcement learning optimizing through feedback rewards",
+        "Unsupervised learning discovering patterns without labels",
+        "Transfer learning applying pretrained model knowledge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reinforcement learning involves an agent learning through interaction with an environment, receiving rewards for beneficial actions and penalties for undesirable ones.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 64,
+      "question": "What is the primary purpose of feature engineering in ML development?",
+      "options": [
+        "Reducing the overall size of the training dataset",
+        "Creating input features that better represent the problem",
+        "Increasing the number of layers in neural networks",
+        "Speeding up the model training process time"
+      ],
+      "correctIndex": 1,
+      "explanation": "Feature engineering uses domain knowledge to create new input features that better represent the underlying problem, potentially improving model performance and interpretability.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 65,
+      "question": "What is MLOps in the context of machine learning?",
+      "options": [
+        "A specific machine learning algorithm for operations",
+        "Practices for ML model deployment and maintenance lifecycle",
+        "A programming language designed for ML development",
+        "Hardware specifically designed for ML computations"
+      ],
+      "correctIndex": 1,
+      "explanation": "MLOps (Machine Learning Operations) streamlines taking ML models to production and maintaining them. It includes CI/CD for models, monitoring, and governance practices.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 66,
+      "question": "Which use case is best suited for generative AI summarization capabilities?",
+      "options": [
+        "Classifying images into predefined categories only",
+        "Condensing lengthy reports into concise key points",
+        "Detecting anomalies in time-series sensor data",
+        "Predicting numerical values from historical trends"
+      ],
+      "correctIndex": 1,
+      "explanation": "Summarization is a key generative AI capability that distills large volumes of text into concise summaries. It's valuable for business intelligence, legal review, and news aggregation.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 67,
+      "question": "What is the main advantage of using Amazon Bedrock over training custom models?",
+      "options": [
+        "It provides unlimited free compute resources for inference",
+        "It offers managed access without ML infrastructure expertise",
+        "It guarantees higher accuracy than any custom-trained model",
+        "It eliminates the need for any prompt engineering work"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Bedrock provides managed access to foundation models without requiring extensive ML expertise or infrastructure, lowering barriers to AI development.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 68,
+      "question": "What is the benefit of implementing guardrails in generative AI applications?",
+      "options": [
+        "They automatically improve model accuracy over time",
+        "They ensure outputs align with policies and safety requirements",
+        "They eliminate all computational costs for inference",
+        "They remove the need for any human review process"
+      ],
+      "correctIndex": 1,
+      "explanation": "Guardrails ensure AI outputs align with business policies, ethical guidelines, and safety requirements through content filtering, input validation, and output formatting.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 69,
+      "question": "Which approach helps reduce model inference costs while maintaining acceptable performance?",
+      "options": [
+        "Always using the largest available model architecture",
+        "Model optimization including quantization and distillation",
+        "Running inference only during peak business hours",
+        "Storing all model weights in the fastest storage tier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Model optimization techniques like quantization and distillation reduce model size and computational requirements while maintaining acceptable performance levels for cost efficiency.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 70,
+      "question": "What consideration is important when selecting models for low-latency applications?",
+      "options": [
+        "Maximum model size for best possible performance",
+        "Response time requirements and inference speed",
+        "Total training data size regardless of relevance",
+        "Number of model parameters without optimization"
+      ],
+      "correctIndex": 1,
+      "explanation": "For low-latency applications, response time and inference speed are critical. Smaller, optimized models may be preferred over larger ones that provide only marginally better accuracy.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 71,
+      "question": "What is bias mitigation in responsible AI development?",
+      "options": [
+        "Removing all human involvement from AI systems",
+        "Identifying and reducing unfair discrimination in AI systems",
+        "Increasing the speed of model training processes",
+        "Maximizing model accuracy above all other concerns"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bias mitigation involves examining training data, algorithms, and outputs to prevent unfair discrimination and ensure AI systems don't perpetuate existing societal biases.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 72,
+      "question": "What is inclusivity in the context of responsible AI?",
+      "options": [
+        "Using the most inclusive programming languages only",
+        "Considering diverse perspectives and user accessibility",
+        "Including all possible data regardless of relevance",
+        "Making AI systems available only to technical users"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inclusivity means considering diverse perspectives and ensuring AI systems are accessible and beneficial to a wide range of users including those with disabilities or from underrepresented communities.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 73,
+      "question": "Which AWS service helps with auditing and logging API activities for compliance?",
+      "options": [
+        "Amazon Macie for sensitive data discovery in storage",
+        "AWS CloudTrail for recording API calls and activities",
+        "AWS KMS for encryption key management and rotation",
+        "Amazon GuardDuty for continuous threat detection"
+      ],
+      "correctIndex": 1,
+      "explanation": "AWS CloudTrail records API calls and activities in your AWS account, providing audit logs essential for security analysis and compliance requirements.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 74,
+      "question": "What is the purpose of data cataloging for AI systems?",
+      "options": [
+        "Automatically cleaning and preprocessing all data",
+        "Creating an organized inventory of data assets",
+        "Generating synthetic data for model training",
+        "Compressing data to reduce storage costs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Data cataloging creates an organized inventory of data assets, facilitating discovery, providing context about quality, and enabling governance and access control for AI projects.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 75,
+      "question": "Which AWS service helps build and manage secure data lakes for AI?",
+      "options": [
+        "Amazon S3 for object storage without governance",
+        "AWS Lake Formation for building secure data lakes",
+        "Amazon RDS for relational database management",
+        "Amazon DynamoDB for NoSQL database operations"
+      ],
+      "correctIndex": 1,
+      "explanation": "AWS Lake Formation helps build, secure, and manage data lakes. It includes a central catalog for registering data and defining access policies for AI and analytics workloads.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 76,
+      "question": "What does Amazon Translate provide?",
+      "options": [
+        "Speech recognition and transcription to text format",
+        "Neural machine translation between languages",
+        "Text-to-speech conversion with multiple voices",
+        "Sentiment analysis of customer communications"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Translate is a neural machine translation service that delivers fast, high-quality language translation. It supports many language pairs for content localization.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 77,
+      "question": "What is the primary function of Amazon SageMaker Ground Truth?",
+      "options": [
+        "Deploying models to production endpoints automatically",
+        "Creating labeled datasets for machine learning training",
+        "Monitoring model performance in production systems",
+        "Optimizing hyperparameters during model training"
+      ],
+      "correctIndex": 1,
+      "explanation": "SageMaker Ground Truth helps create high-quality labeled datasets for ML training. It combines human labelers with ML-assisted labeling to reduce costs and improve quality.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 78,
+      "question": "Which inference type is suitable for processing monthly customer churn predictions?",
+      "options": [
+        "Real-time inferencing requiring immediate response",
+        "Batch inferencing processing large volumes on schedule",
+        "Streaming inferencing for continuous data flow",
+        "Edge inferencing on local devices without cloud"
+      ],
+      "correctIndex": 1,
+      "explanation": "Batch inferencing processes large volumes of data at once on a scheduled basis. It's ideal for non-time-sensitive applications like monthly churn predictions or bulk recommendations.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 79,
+      "question": "What is the purpose of model evaluation benchmarks like GLUE and SuperGLUE?",
+      "options": [
+        "Training models on specialized domain-specific data",
+        "Standardized testing of natural language understanding",
+        "Deploying models to production cloud infrastructure",
+        "Optimizing model size for edge device deployment"
+      ],
+      "correctIndex": 1,
+      "explanation": "GLUE and SuperGLUE are benchmark datasets for evaluating natural language understanding. They provide standardized comparisons across different models and research efforts.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 80,
+      "question": "What is the main benefit of Retrieval Augmented Generation for enterprise applications?",
+      "options": [
+        "It eliminates the need for any foundation models",
+        "It enables access to current and proprietary information",
+        "It removes all computational costs for inference",
+        "It guarantees perfect accuracy in all responses"
+      ],
+      "correctIndex": 1,
+      "explanation": "RAG retrieves relevant information from knowledge bases before generating responses. This enables access to current, domain-specific, or proprietary information not in the base model.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 81,
+      "question": "What AWS service provides agents that can perform multi-step tasks using foundation models?",
+      "options": [
+        "Amazon SageMaker for model training and deployment",
+        "Amazon Bedrock Agents for autonomous task completion",
+        "AWS Lambda for serverless function execution",
+        "Amazon Comprehend for text analysis tasks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amazon Bedrock Agents can autonomously break down and execute multi-step tasks using foundation models, integrating with APIs and data sources to complete complex workflows.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 82,
+      "question": "What is the purpose of Amazon Bedrock Knowledge Bases?",
+      "options": [
+        "Storing model weights and training checkpoints",
+        "Connecting foundation models to enterprise data for RAG",
+        "Managing user access permissions and policies",
+        "Logging model inference requests and responses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bedrock Knowledge Bases enable RAG by connecting foundation models to enterprise data sources. This allows models to retrieve and use company-specific information when generating responses.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 83,
+      "question": "Which practice helps prevent prompt injection attacks in AI applications?",
+      "options": [
+        "Using larger models with more training data",
+        "Implementing input validation and sanitization",
+        "Increasing the temperature parameter value",
+        "Removing all context from user prompts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Input validation and sanitization help detect and prevent potentially malicious prompts that could manipulate model behavior or bypass intended functionality.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 84,
+      "question": "What is the purpose of output filtering in generative AI applications?",
+      "options": [
+        "Reducing the total number of tokens generated",
+        "Screening responses for inappropriate or sensitive content",
+        "Converting outputs to different file formats",
+        "Caching responses for faster repeated queries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Output filtering screens AI-generated responses for inappropriate, harmful, or sensitive content before delivery to users, ensuring outputs align with policies and guidelines.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 85,
+      "question": "What factor should be considered when choosing between SageMaker and Bedrock for a project?",
+      "options": [
+        "Bedrock is always faster than SageMaker for inference",
+        "Need for custom model training versus managed FM access",
+        "SageMaker only works with structured tabular data",
+        "Bedrock provides unlimited free model access and compute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Choose SageMaker when you need custom model training, fine-tuning control, or specialized algorithms. Choose Bedrock when you need managed access to foundation models without ML infrastructure complexity.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 86,
+      "question": "Which TWO of the following are key benefits of using Amazon Bedrock for generative AI applications? (Select 2)",
+      "options": [
+        "Access to multiple foundation models through a single API interface",
+        "Automatic training of custom models without any data required",
+        "Fully managed service requiring no ML infrastructure expertise",
+        "Free unlimited usage for all foundation model inference"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Amazon Bedrock provides access to multiple foundation models through a single API and is fully managed, eliminating the need for ML infrastructure expertise. It does require data for customization and has usage-based pricing.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 87,
+      "question": "Which TWO prompt engineering techniques involve providing examples to guide model outputs? (Select 2)",
+      "options": [
+        "Zero-shot learning without any examples provided",
+        "Few-shot learning with multiple input-output examples",
+        "Single-shot learning with one example for format",
+        "Chain-of-thought breaking problems into steps"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [1, 2],
+      "explanation": "Few-shot learning provides 2-5 examples to demonstrate patterns, while single-shot learning uses one example to set the expected format. Zero-shot uses no examples, and chain-of-thought focuses on reasoning steps.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 88,
+      "question": "Which TWO AWS services are specifically designed for natural language processing tasks? (Select 2)",
+      "options": [
+        "Amazon Comprehend for text analysis and sentiment detection",
+        "Amazon Rekognition for image and video content analysis",
+        "Amazon Lex for building conversational chatbot interfaces",
+        "Amazon Polly for converting text to speech audio"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Amazon Comprehend provides NLP capabilities like sentiment analysis and entity recognition. Amazon Lex enables building conversational interfaces with NLU. Rekognition is for computer vision, and Polly is for speech synthesis.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 89,
+      "question": "Which TWO are characteristics of responsible AI development? (Select 2)",
+      "options": [
+        "Maximizing model accuracy regardless of other considerations",
+        "Ensuring fairness and preventing discrimination in outputs",
+        "Implementing transparency and explainability mechanisms",
+        "Prioritizing speed of deployment over safety testing"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [1, 2],
+      "explanation": "Responsible AI prioritizes fairness to prevent discrimination and transparency to explain decisions. It balances accuracy with ethical considerations and requires thorough safety testing before deployment.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 90,
+      "question": "Which TWO AWS services help secure AI systems and protect sensitive data? (Select 2)",
+      "options": [
+        "AWS KMS for encryption key management and data protection",
+        "Amazon Personalize for generating product recommendations",
+        "Amazon Macie for discovering and protecting sensitive data",
+        "Amazon Forecast for time-series demand predictions"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "AWS KMS manages encryption keys for protecting data at rest and in transit. Amazon Macie uses ML to discover and protect sensitive data like PII. Personalize and Forecast are AI services, not security services.",
+      "domain": "Security, Compliance, and Governance"
+    },
+    {
+      "id": 91,
+      "question": "Which TWO are valid use cases for generative AI in business applications? (Select 2)",
+      "options": [
+        "Generating personalized marketing content and product descriptions",
+        "Replacing all human decision-making without any oversight",
+        "Building intelligent chatbots for customer service automation",
+        "Guaranteeing 100% accurate outputs without any verification"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Generative AI excels at content generation and building chatbots. However, it should augment human decision-making with oversight, and outputs should be verified as AI can produce hallucinations.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 92,
+      "question": "Which TWO metrics are commonly used for evaluating text generation quality? (Select 2)",
+      "options": [
+        "ROUGE for measuring text overlap with reference summaries",
+        "Accuracy for binary classification prediction correctness",
+        "BLEU for evaluating machine translation quality output",
+        "Precision for measuring true positive prediction rates"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "ROUGE is used for summarization evaluation measuring text overlap. BLEU evaluates machine translation quality. Accuracy and precision are classification metrics, not text generation metrics.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 93,
+      "question": "Which TWO are risks associated with prompt engineering in AI applications? (Select 2)",
+      "options": [
+        "Exposure of sensitive information through prompts or outputs",
+        "Automatic improvement of model accuracy over time",
+        "Prompt injection attacks manipulating model behavior",
+        "Reduced computational costs for model inference"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Exposure risks sensitive data leakage through prompts. Prompt injection attacks use malicious inputs to manipulate outputs. These are security concerns requiring input validation and output filtering.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 94,
+      "question": "Which TWO types of machine learning use labeled training data? (Select 2)",
+      "options": [
+        "Supervised learning for classification and regression tasks",
+        "Unsupervised learning for clustering without predefined labels",
+        "Semi-supervised learning combining labeled and unlabeled data",
+        "Reinforcement learning based on rewards and penalties"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Supervised learning requires fully labeled data for training. Semi-supervised learning uses a combination of labeled and unlabeled data. Unsupervised learning uses no labels, and reinforcement learning uses reward signals.",
+      "domain": "Fundamentals of AI and ML"
+    },
+    {
+      "id": 95,
+      "question": "Which TWO features does Guardrails for Amazon Bedrock provide? (Select 2)",
+      "options": [
+        "Content filtering to prevent inappropriate output generation",
+        "Automatic model training without any configuration needed",
+        "Input validation to ensure prompts meet defined criteria",
+        "Free unlimited API calls to all foundation models"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Guardrails provides content filtering to block inappropriate content and input validation to ensure prompts meet criteria. It doesn't train models or provide free unlimited access.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 96,
+      "question": "Which TWO are components of the foundation model lifecycle? (Select 2)",
+      "options": [
+        "Fine-tuning to adapt models to specific domains or tasks",
+        "Ignoring evaluation and deploying models immediately",
+        "Pre-training on large diverse datasets for general knowledge",
+        "Skipping data selection to speed up development time"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Pre-training develops general knowledge from large datasets. Fine-tuning adapts models to specific tasks. Proper evaluation and careful data selection are essential parts of the lifecycle.",
+      "domain": "Fundamentals of Generative AI"
+    },
+    {
+      "id": 97,
+      "question": "Which TWO practices help mitigate bias in AI systems? (Select 2)",
+      "options": [
+        "Using balanced and diverse datasets for model training",
+        "Training only on data from a single demographic group",
+        "Regular auditing of model outputs for fairness issues",
+        "Ignoring protected characteristics in fairness evaluation"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Balanced, diverse datasets help prevent bias from overrepresented groups. Regular auditing identifies fairness issues in outputs. Training on single demographics or ignoring protected characteristics increases bias.",
+      "domain": "Guidelines for Responsible AI"
+    },
+    {
+      "id": 98,
+      "question": "Which TWO AWS services can be used for speech-related AI applications? (Select 2)",
+      "options": [
+        "Amazon Transcribe for converting speech audio to text",
+        "Amazon Textract for extracting data from document images",
+        "Amazon Polly for generating speech audio from text input",
+        "Amazon Comprehend for analyzing sentiment in text data"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Amazon Transcribe provides speech-to-text conversion. Amazon Polly provides text-to-speech synthesis. Textract is for document extraction, and Comprehend is for text analysis, not speech.",
+      "domain": "AWS Managed AI Services"
+    },
+    {
+      "id": 99,
+      "question": "Which TWO are key considerations when selecting a foundation model for production use? (Select 2)",
+      "options": [
+        "Cost efficiency and token pricing for the expected usage",
+        "Always selecting the largest model regardless of needs",
+        "Latency requirements for the specific application use case",
+        "Ignoring model capabilities and focusing only on brand"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "Cost efficiency matters for sustainable production use. Latency requirements determine if smaller, faster models are needed. Model selection should match actual needs, not just size or brand.",
+      "domain": "Applications of Foundation Models"
+    },
+    {
+      "id": 100,
+      "question": "Which TWO are benefits of implementing RAG (Retrieval Augmented Generation)? (Select 2)",
+      "options": [
+        "Access to current information beyond the model's training data",
+        "Elimination of all hallucinations in generated responses",
+        "Ability to use proprietary enterprise data in responses",
+        "Removal of the need for any foundation model usage"
+      ],
+      "multiSelect": true,
+      "selectCount": 2,
+      "correctIndices": [0, 2],
+      "explanation": "RAG enables access to current information and proprietary data by retrieving from knowledge bases. It reduces but doesn't eliminate hallucinations, and still requires foundation models for generation.",
+      "domain": "Applications of Foundation Models"
+    }
+  ]
+}
