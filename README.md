@@ -2,6 +2,12 @@
 
 A free, open-source practice test application for the AWS Certified AI Practitioner (AIF-C01) certification exam.
 
+## 🚀 Try It Now
+
+**[Start Practice Test](https://afsalmadathingal.github.io/aws-aif-c01-practice-test/)**
+
+No installation required - practice directly in your browser!
+
 ## Features
 
 - **100 Practice Questions** covering all exam domains
@@ -40,9 +46,9 @@ python -m http.server 8000
 # http://localhost:8000
 ```
 
-### Option 2: Use GitHub Pages
+### Option 2: Use GitHub Pages (Recommended)
 
-Visit: `https://YOUR_USERNAME.github.io/aws-aif-c01-practice-test`
+Visit: **https://afsalmadathingal.github.io/aws-aif-c01-practice-test/**
 
 ## Keyboard Shortcuts
 
