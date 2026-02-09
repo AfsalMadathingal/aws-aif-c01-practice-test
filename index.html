@@ -295,16 +295,21 @@
         let allQuestions = [];
         let questions = [];
         let currentIndex = 0;
-        let userAnswers = []; // For single: number or null, for multi: array or null
+        let userAnswers = []; // For single: option id string or null, for multi: array of id strings or null
+        let optionShuffles = []; // Per-question shuffled option arrays, persisted for the session
         let mode = 'practice';
         let isReviewing = false;
-        let currentSelections = []; // Temporary selections for multi-select
+        let currentSelections = []; // Temporary selections for multi-select (option id strings)
 
         async function loadQuestions() {
             try {
-                const response = await fetch('questions.json');
-                const data = await response.json();
-                allQuestions = data.questions;
+                const manifestRes = await fetch('questions/manifest.json');
+                const manifest = await manifestRes.json();
+                const filePromises = manifest.domains.map(f =>
+                    fetch('questions/' + f).then(r => r.json())
+                );
+                const domainFiles = await Promise.all(filePromises);
+                allQuestions = domainFiles.flatMap(d => d.questions);
                 populateDomainFilter();
                 updateQuestionCount();
             } catch (error) {
@@ -342,6 +347,7 @@
             const filter = document.getElementById('domain-filter').value;
             const filtered = filter === 'all' ? allQuestions : allQuestions.filter(q => q.domain === filter);
             questions = shuffle(filtered);
+            optionShuffles = questions.map(q => shuffle(q.options));
             currentIndex = 0;
             userAnswers = questions.map(() => null);
             currentSelections = [];
@@ -357,15 +363,20 @@
             return q.multiSelect === true;
         }
 
+        function getCorrectIds(q) {
+            if (isMultiSelect(q)) return q.correctAnswers;
+            return [q.correctAnswer];
+        }
+
         function isAnswerCorrect(q, answer) {
             if (answer === null) return false;
             if (isMultiSelect(q)) {
                 if (!Array.isArray(answer)) return false;
-                const correct = q.correctIndices.slice().sort();
+                const correct = q.correctAnswers.slice().sort();
                 const given = answer.slice().sort();
                 return correct.length === given.length && correct.every((v, i) => v === given[i]);
             } else {
-                return answer === q.correctIndex;
+                return answer === q.correctAnswer;
             }
         }
 
@@ -373,6 +384,8 @@
             const q = questions[currentIndex];
             const total = questions.length;
             const multi = isMultiSelect(q);
+            const shuffledOpts = optionShuffles[currentIndex];
+            const correctIds = getCorrectIds(q);
 
             document.getElementById('progress').style.width = `${((currentIndex + 1) / total) * 100}%`;
             document.getElementById('current-question').textContent = `${currentIndex + 1} / ${total}`;
@@ -395,45 +408,55 @@
             const answered = userAnswers[currentIndex] !== null;
             const showAnswer = (mode === 'practice' || isReviewing) && answered;
 
-            // Reset current selections only when navigating to a different question
-            // (handled in nextQuestion/prevQuestion/startQuiz, not here)
-
             const container = document.getElementById('options');
             container.innerHTML = '';
             const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
 
-            q.options.forEach((opt, i) => {
+            shuffledOpts.forEach((opt, i) => {
+                const optId = opt.id;
                 const div = document.createElement('div');
                 div.className = 'option';
                 if (multi) div.classList.add('multi-select');
 
                 if (showAnswer) {
+                    const isCorrectOption = correctIds.includes(optId);
                     if (multi) {
-                        const isCorrectOption = q.correctIndices.includes(i);
-                        const wasSelected = userAnswers[currentIndex].includes(i);
+                        const wasSelected = userAnswers[currentIndex].includes(optId);
                         if (isCorrectOption) {
                             div.classList.add(wasSelected ? 'correct' : 'show-correct');
                         } else if (wasSelected) {
                             div.classList.add('incorrect');
                         }
                     } else {
-                        if (i === q.correctIndex) div.classList.add('correct');
-                        else if (i === userAnswers[currentIndex]) div.classList.add('incorrect');
+                        if (isCorrectOption) div.classList.add('correct');
+                        else if (optId === userAnswers[currentIndex]) div.classList.add('incorrect');
                     }
                     div.classList.add('disabled');
                 } else if (!answered) {
-                    if (multi && currentSelections.includes(i)) {
+                    if (multi && currentSelections.includes(optId)) {
                         div.classList.add('selected');
-                    } else if (!multi && i === userAnswers[currentIndex]) {
+                    } else if (!multi && optId === userAnswers[currentIndex]) {
                         div.classList.add('selected');
                     }
                 }
 
-                const marker = multi ? (currentSelections.includes(i) || (answered && userAnswers[currentIndex].includes(i)) ? '✓' : '') : letters[i];
-                div.innerHTML = `<span class="option-marker">${multi && !showAnswer ? (currentSelections.includes(i) ? '✓' : '') : (showAnswer && multi ? (q.correctIndices.includes(i) ? '✓' : (userAnswers[currentIndex].includes(i) ? '✗' : '')) : letters[i])}</span><span class="option-text">${opt}</span>`;
+                let markerContent;
+                if (multi) {
+                    if (showAnswer) {
+                        const isCorrectOption = correctIds.includes(optId);
+                        const wasSelected = userAnswers[currentIndex].includes(optId);
+                        markerContent = isCorrectOption ? '✓' : (wasSelected ? '✗' : '');
+                    } else {
+                        markerContent = currentSelections.includes(optId) ? '✓' : '';
+                    }
+                } else {
+                    markerContent = letters[i];
+                }
+
+                div.innerHTML = `<span class="option-marker">${markerContent}</span><span class="option-text">${opt.text}</span>`;
 
                 if (!answered || (mode === 'exam' && !isReviewing)) {
-                    div.onclick = () => selectAnswer(i);
+                    div.onclick = () => selectAnswer(optId);
                 }
                 container.appendChild(div);
             });
@@ -470,7 +493,7 @@
                 currentIndex === total - 1 ? (mode === 'exam' && !isReviewing ? 'Finish' : 'Results') : 'Next';
         }
 
-        function selectAnswer(index) {
+        function selectAnswer(optionId) {
             const q = questions[currentIndex];
             const answered = userAnswers[currentIndex] !== null;
 
@@ -484,14 +507,14 @@
             }
 
             if (isMultiSelect(q)) {
-                if (currentSelections.includes(index)) {
-                    currentSelections = currentSelections.filter(i => i !== index);
+                if (currentSelections.includes(optionId)) {
+                    currentSelections = currentSelections.filter(id => id !== optionId);
                 } else if (currentSelections.length < q.selectCount) {
-                    currentSelections.push(index);
+                    currentSelections.push(optionId);
                 }
                 showQuestion();
             } else {
-                userAnswers[currentIndex] = index;
+                userAnswers[currentIndex] = optionId;
                 showQuestion();
             }
         }
@@ -581,7 +604,8 @@
             }
             else if (e.key >= '1' && e.key <= '6') {
                 const i = parseInt(e.key) - 1;
-                if (i < questions[currentIndex].options.length) selectAnswer(i);
+                const shuffledOpts = optionShuffles[currentIndex];
+                if (i < shuffledOpts.length) selectAnswer(shuffledOpts[i].id);
             }
         };
 
