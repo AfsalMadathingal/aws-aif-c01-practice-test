@@ -344,6 +344,7 @@
             questions = shuffle(filtered);
             currentIndex = 0;
             userAnswers = questions.map(() => null);
+            currentSelections = [];
             isReviewing = false;
 
             document.getElementById('start-screen').classList.add('hidden');
@@ -394,10 +395,8 @@
             const answered = userAnswers[currentIndex] !== null;
             const showAnswer = (mode === 'practice' || isReviewing) && answered;
 
-            // Reset current selections
-            if (!answered && multi) {
-                currentSelections = [];
-            }
+            // Reset current selections only when navigating to a different question
+            // (handled in nextQuestion/prevQuestion/startQuiz, not here)
 
             const container = document.getElementById('options');
             container.innerHTML = '';
